@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+results/raw/**/*.jsonl
+training/checkpoints/
+.DS_Store
+logs/
+*.log
+nohup.out
+data/gsm8k/test.jsonl
+data/math500/test.jsonl
+data/aime24/test.jsonl

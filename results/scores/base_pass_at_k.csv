@@ -1,0 +1,2 @@
+model,benchmark,n_problems,pass@1,pass@2,pass@4,pass@8,pass@16,pass@32,pass@64,pass@128,pass@256,avg_correct
+custom,custom,22,0.11363636363636367,0.2159090909090909,0.38961038961038974,0.6363636363636364,,,,,,0.9090909090909091

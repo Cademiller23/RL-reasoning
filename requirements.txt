@@ -1,0 +1,10 @@
+openai>=1.0.0
+datasets
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+jsonlines
+sympy
+scipy
