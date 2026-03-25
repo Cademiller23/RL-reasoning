@@ -42,9 +42,9 @@ LM_STUDIO_API_KEY: Final[str] = "lm-studio"
 # Run http://localhost:1234/v1/models to see the exact identifier.
 # ---------------------------------------------------------------------------
 MODELS: dict[str, str] = {
-    "qwen1.5b": os.environ.get("MODEL_QWEN1_5B", "qwen2.5-1.5b"),
-    "qwen7b": os.environ.get("MODEL_QWEN7B", "qwen2.5-7b"),
-    "llama8b": os.environ.get("MODEL_LLAMA8B", "llama-3.1-8b"),
+    "qwen1.5b": "/workspace/models/qwen2.5-1.5b",
+    "qwen7b": "/workspace/models/qwen2.5-7b",
+    "llama8b": "/workspace/models/llama-3.1-8b",
 }
 
 JUDGE_MODEL: str = os.environ.get(

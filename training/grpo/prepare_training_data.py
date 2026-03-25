@@ -29,8 +29,8 @@ def main():
     for i, ex in enumerate(load_dataset("openai/gsm8k","main",split="train")):
         recs.append({"id":f"gsm_t_{i}","problem":ex["question"],"answer":_gsm_answer(ex["answer"]),"source":"gsm8k"})
     log.info("Loading competition_math train …")
-    for i, ex in enumerate(load_dataset("hendrycks/competition_math",split="train")):
-        recs.append({"id":f"cmath_t_{i}","problem":ex["problem"],"answer":_boxed(ex["solution"]),"source":"competition_math"})
+    for i, ex in enumerate(load_dataset("HuggingFaceH4/MATH-500",split="test")):
+        recs.append({"id":f"math500_t_{i}","problem":ex["problem"],"answer":_boxed(ex["answer"]),"source":"math500"})
     os.makedirs(os.path.dirname(args.output), exist_ok=True)
     with open(args.output,"w") as f:
         for r in recs: f.write(json.dumps(r)+"\n")
