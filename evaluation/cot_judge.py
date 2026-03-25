@@ -53,10 +53,10 @@ class CoTJudge:
                         {"role": "system", "content": SYSTEM_PROMPT},
                         {"role": "user", "content": format_judge_prompt(problem, gold, output)},
                     ],
-                    max_tokens=10,
+                    max_tokens=200,
                     temperature=0.0,
                 )
-                return resp.choices[0].message.content.strip().upper().startswith("VALID")
+                text = resp.choices[0].message.content.strip().upper(); return "VALID" in text and "INVALID" not in text
             except Exception as exc:
                 log.warning("Judge error: %s", exc)
                 return False
