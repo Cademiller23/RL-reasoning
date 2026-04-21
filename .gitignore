@@ -1,12 +1,22 @@
 venv/
 __pycache__/
 *.pyc
-results/raw/**/*.jsonl
-training/checkpoints/
 .DS_Store
-logs/
-*.log
-nohup.out
-data/gsm8k/test.jsonl
-data/math500/test.jsonl
-data/aime24/test.jsonl
+
+# Large data files (backed up to HF Hub separately)
+results/raw/base/*_raw.jsonl
+results/judged/base/*_judged.jsonl
+results/raw/base/_legacy/
+downloaded_results/
+
+# Logs
+logs/*.log
+logs/*.err
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+
+# Notebooks output
+.ipynb_checkpoints/
