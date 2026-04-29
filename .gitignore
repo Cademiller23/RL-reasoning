@@ -20,3 +20,29 @@ logs/*.err
 
 # Notebooks output
 .ipynb_checkpoints/
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Large data — lives on HF Hub
+results/raw/
+results/judged/
+*.jsonl.gz
+*.safetensors
+*.bin
+checkpoints/
+hf_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+*.key
